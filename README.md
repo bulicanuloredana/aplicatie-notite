@@ -5,3 +5,7 @@
 "- Creare noti?e" 
 "- Editare ?i ?tergere noti?e" 
 "- Cautare ?i filtrare noti?e" 
+"" 
+"## Func?ionalita?i note" 
+"- Creare noti?e" 
+"- Editare ?i ?tergere noti?e" 
